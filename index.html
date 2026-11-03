@@ -3,88 +3,477 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Hyper Link To My Creations</title>
-    <link href="https://fonts.googleapis.com/css2?family=Sacramento&display=swap" rel="stylesheet">
-    <style>
-        body {
-            background-color: rgb(20, 20, 20);
-            text-align: center;
-            font-family: Arial, sans-serif;
-        }
-
-        a {
-            color: inherit;
-            text-decoration: none;
-            display: inline-block;
-            transition: transform 0.3s ease, text-shadow 0.3s ease;
-        }
-
-        /* Neon Heading */
-        h1 {
-            color: #fff;
-            text-shadow:
-                0 0 7px #fff,
-                0 0 10px #fff,
-                0 0 21px #fff,
-                0 0 42px #0fa,
-                0 0 82px #0fa,
-                0 0 92px #0fa,
-                0 0 102px #0fa,
-                0 0 151px #0fa;
-        }
-
-        /* Glowing Link */
-        h5 {
-            font-size: 30px;
-            color: #ffa500;
-            font-family: "Sacramento", cursive;
-            text-shadow: 
-                0 0 5px #ffa500, 
-                0 0 15px #ffa500, 
-                0 0 20px #ffa500, 
-                0 0 40px #ffa500, 
-                0 0 60px #ff0000, 
-                0 0 80px #ff8d00, 
-                0 0 98px #ff0000;
-            animation: blink 3s infinite alternate;
-            transition: transform 0.3s ease;
-        }
-
-        /* Hover Effect */
-        a:hover h5 {
-            transform: scale(1.1);
-            text-shadow: 
-                0 0 10px #ff6600, 
-                0 0 30px #ff4500, 
-                0 0 40px #ff0000;
-        }
-
-        /* Blinking Animation */
-        @keyframes blink {
-            0% { opacity: 1; }
-            50% { opacity: 0.7; }
-            100% { opacity: 1; }
-        }
-    </style>
+    <title>Jagdish Sah — live projects, one index</title>
+    <meta name="description" content="Every project Jagdish Sah has shipped across @Jagdishsah, @Jagdishsah126, @DayaSah and @YourZara — 22 live sites and 1 local demo, with what each one does.">
+    <meta name="author" content="Jagdish Sah">
+    <meta name="theme-color" content="#08090c">
+    <link rel="canonical" href="https://url.jagdishsah.com.np/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jagdish Sah — live projects, one index">
+    <meta property="og:description" content="22 live deployments across four GitHub accounts: PWAs, NEPSE data tools, festival pages and AI experiments.">
+    <meta property="og:url" content="https://url.jagdishsah.com.np/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%2338e1ff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1>Link To My Creation</h1>
-    <br>
-    <a href="Calculator.html">
-        <h5>1. Simple Calculator</h5>
-    </a>
-    <br>
-     <a href="https://jagdishsah.github.io/Nepal_Mobile_store/">
-        <h5>2. Nepal Mobile Store</h5>
-    </a>
-    <br>
-     <a href="https://jagdishsah.github.io/Redesigned_Nepal_Mobile_store/">
-        <h5>3. Nepal Mobile Store Redesigned</h5>
-    </a>
-    <br>
-     <a href="cricket.html">
-        <h5>4. Cricket</h5>
-    </a>
-    <br>
+    <a class="skip" href="#apps">Skip to the projects</a>
+
+    <header class="topbar">
+        <div class="wrap topbar__inner">
+            <a class="brand" href="#top">
+                <span class="brand__dot" aria-hidden="true"></span>
+                <span>jagdishsah<span class="brand__dim">.com.np</span></span>
+            </a>
+
+            <nav class="nav" aria-label="Sections">
+                <a href="#apps">Apps</a>
+                <a href="#nepse">NEPSE</a>
+                <a href="#occasions">Occasions</a>
+                <a href="#lab">Lab</a>
+                <a href="#study">Study</a>
+                <a href="#accounts">Accounts</a>
+            </nav>
+
+            <div class="search">
+                <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <circle cx="11" cy="11" r="7"></circle>
+                    <path d="m20 20-3.5-3.5"></path>
+                </svg>
+                <input id="q" type="search" placeholder="Search projects" autocomplete="off" spellcheck="false" aria-label="Search projects">
+                <kbd aria-hidden="true">/</kbd>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+        <section class="hero">
+            <div class="wrap hero__inner">
+                <p class="eyebrow">
+                    <span><b>4</b> accounts</span>
+                    <span><b>22</b> live sites</span>
+                    <span><b>1</b> local demo</span>
+                </p>
+                <h1>Everything I build,<br><em>live in one place.</em></h1>
+                <p class="lede">
+                    Twenty-two working sites spread over four GitHub accounts &mdash; offline-first PWAs in
+                    Nepali rupees, NEPSE floorsheet tooling, festival pages, an AI prompt experiment, and the
+                    two first drafts that started it all. Every card below opens the running thing, not a
+                    screenshot of it.
+                </p>
+                <div class="hero__actions">
+                    <a class="btn btn--primary" href="#apps">Browse all 23 &darr;</a>
+                    <a class="btn" href="https://jagdishsah.com.np" target="_blank" rel="noopener">Portfolio &#8599;</a>
+                    <a class="btn" href="https://github.com/Jagdishsah" target="_blank" rel="noopener">GitHub &#8599;</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="wrap groups">
+            <p class="status" id="status" role="status" aria-live="polite">Showing all 23 projects</p>
+
+            <!-- ============================== APPS ============================== -->
+            <section class="group" id="apps" data-cat="apps">
+                <header class="group__head">
+                    <h2>Apps &amp; Tools</h2>
+                    <span class="group__count">6</span>
+                    <p class="group__note">Things you actually use: offline-first PWAs, storefronts and a couple of early school builds.</p>
+                </header>
+
+                <div class="grid">
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">PWA</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://canteen-wrc.vercel.app/" target="_blank" rel="noopener">Canteen</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A handcrafted, zero-cloud progressive web app for hostellers. Everything runs client-side, so there is no backend to keep alive and no account to create.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/Canteen" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">Finance</span>
+                            <span class="card__badge">In progress</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://my-finance-omega-ecru.vercel.app" target="_blank" rel="noopener">My Expenditure</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">Mobile-first, offline-first tracker for Nepali rupees: cash, banks, digital wallets and cash-like investments in one local ledger. Still under construction.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/My_Expenditure" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">Data explorer</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://mongodb-liart-iota.vercel.app" target="_blank" rel="noopener">Smart Money Trade Explorer</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A browser view over stored NEPSE trades &mdash; filter the records and read the market one stock and one broker at a time.</p>
+                        <footer class="card__foot">
+                            <span>@DayaSah</span>
+                            <a class="card__src" href="https://github.com/DayaSah/mongodb" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">Storefront</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah.github.io/Nepal_Mobile_store/" target="_blank" rel="noopener">Nepal Mobile Store</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">Grade 12 Computer Science coursework (Computer Project-02, Prasadi Academy, 2081 BS / 2025): a small smartphone storefront in plain HTML and CSS.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/Nepal_Mobile_store" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">Storefront</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah.github.io/Redesigned_Nepal_Mobile_store/" target="_blank" rel="noopener">Nepal Mobile Store, Redesigned</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">The same shop rebuilt with a cleaner catalogue: live NPR prices, warranty details and delivery across Siraha, Kathmandu and the rest of Nepal.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/Redesigned_Nepal_Mobile_store" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="apps">
+                        <div class="card__top">
+                            <span class="card__tag">Local demo</span>
+                            <span class="card__badge card__badge--local">This repo</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="Calculator.html">Simple Calculator</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A grid of digit and operator buttons wired to a result field in one HTML file. No library, no build step, no excuses.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/hyperlink/blob/main/Calculator.html" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ============================= NEPSE ============================= -->
+            <section class="group" id="nepse" data-cat="nepse">
+                <header class="group__head">
+                    <h2>NEPSE &amp; Market Data</h2>
+                    <span class="group__count">5</span>
+                    <p class="group__note">Floorsheet ingestion, broker flow and dashboards for the Nepal Stock Exchange.</p>
+                </header>
+
+                <div class="grid">
+                    <article class="card" data-cat="nepse">
+                        <div class="card__top">
+                            <span class="card__tag">Data viz</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah126.github.io/nepse-floorsheet-archive-Visual/" target="_blank" rel="noopener">NEPSE Broker Flow Visualizer</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">Stock-wise and broker-wise net kitta trends pulled from the floorsheet archive. Fully static, so the whole thing loads as flat files with no backend.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/nepse-floorsheet-archive-Visual" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="nepse">
+                        <div class="card__top">
+                            <span class="card__tag">Analytics</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://floorsheet.vercel.app" target="_blank" rel="noopener">NEPSE Floorsheet Analytics</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">Analytics over daily NEPSE floorsheet trades, backed by a CockroachDB dataset instead of a flat file.</p>
+                        <footer class="card__foot">
+                            <span>@DayaSah</span>
+                            <a class="card__src" href="https://github.com/DayaSah/Floorsheet_cockroachlabs" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="nepse">
+                        <div class="card__top">
+                            <span class="card__tag">Visualizer</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://floorshet-visual.vercel.app" target="_blank" rel="noopener">NEPSE Floorsheet Visualizer</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A high-performance interactive view of floorsheet trading data &mdash; the fastest of the market tools to open and pan around in.</p>
+                        <footer class="card__foot">
+                            <span>@DayaSah</span>
+                            <a class="card__src" href="https://github.com/DayaSah/Floorshet_Visual_By_retotal" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="nepse">
+                        <div class="card__top">
+                            <span class="card__tag">Index</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://yourzara.github.io/Nepse-AI-Intelligence/" target="_blank" rel="noopener">NEPSE AI Intelligence</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">The map for the whole stack: ingestion, storage backends, market analysis and live dashboards, collected from three separate accounts into one page.</p>
+                        <footer class="card__foot">
+                            <span>@YourZara</span>
+                            <a class="card__src" href="https://github.com/YourZara/Nepse-AI-Intelligence" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="nepse">
+                        <div class="card__top">
+                            <span class="card__tag">Dashboard</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://dayasah.github.io/HomePage/" target="_blank" rel="noopener">NEPSE Terminal</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A browser start page that doubles as a market terminal &mdash; AI intelligence, dev and backend links, and the market tools, all one click away.</p>
+                        <footer class="card__foot">
+                            <span>@DayaSah</span>
+                            <a class="card__src" href="https://github.com/DayaSah/HomePage" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+                </div>
+            </section>
+
+            <!-- =========================== OCCASIONS =========================== -->
+            <section class="group" id="occasions" data-cat="occasions">
+                <header class="group__head">
+                    <h2>Occasions &amp; Personal</h2>
+                    <span class="group__count">5</span>
+                    <p class="group__note">Pages built for a specific date, a specific person, or both. Most of them live on their own subdomain.</p>
+                </header>
+
+                <div class="grid">
+                    <article class="card" data-cat="occasions">
+                        <div class="card__top">
+                            <span class="card__tag">Greeting</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://rose.jagdishsah.com.np/" target="_blank" rel="noopener">Happy Rose Day 2026</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A small greeting page for Rose Day, served from its own subdomain off GitHub Pages.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/Happy_Rose_Day" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="occasions">
+                        <div class="card__top">
+                            <span class="card__tag">Greeting</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah.github.io/Propose_Day/" target="_blank" rel="noopener">Propose Day</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A Propose Day page made for friends: static, lightweight, and no dependency beyond the browser.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/Propose_Day" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="occasions">
+                        <div class="card__top">
+                            <span class="card__tag">Festival</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah126.github.io/Happy-Tihar/" target="_blank" rel="noopener">Happy Tihar</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">An interactive Tihar page written in plain HTML, CSS and JavaScript &mdash; festival greeting, zero frameworks.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/Happy-Tihar" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="occasions">
+                        <div class="card__top">
+                            <span class="card__tag">Festival</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://janmashtami.jagdishsah.com.np/" target="_blank" rel="noopener">Krishna Janmashtami &middot; Gita Sanctuary</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A meditative Bhagavad Gita sanctuary built for Janmashtami, on a subdomain of its own rather than tucked inside a folder.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/Happy-Krishna-Janmashtami" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="occasions">
+                        <div class="card__top">
+                            <span class="card__tag">Personal</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://askher.jagdishsah.com.np/" target="_blank" rel="noopener">Merge Conflict Over Coffee</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A one-off site built to ask someone out, named after everyone's favourite git problem. The joke is the whole point.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah126</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah126/merge-conflict-with-love" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ============================== LAB ============================== -->
+            <section class="group" id="lab" data-cat="lab">
+                <header class="group__head">
+                    <h2>Lab &amp; Experiments</h2>
+                    <span class="group__count">4</span>
+                    <p class="group__note">Where the AI, the generative interfaces and the archive of everything older ended up.</p>
+                </header>
+
+                <div class="grid">
+                    <article class="card" data-cat="lab">
+                        <div class="card__top">
+                            <span class="card__tag">AI experiment</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://yourzara.github.io/Same-Prompt-Experiment/" target="_blank" rel="noopener">Same-Prompt Experiment</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">One identical prompt, several AI models, raw unmodified HTML/CSS/JS output side by side. A controlled look at how differently each model builds the same page.</p>
+                        <footer class="card__foot">
+                            <span>@YourZara</span>
+                            <a class="card__src" href="https://github.com/YourZara/Same-Prompt-Experiment" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="lab">
+                        <div class="card__top">
+                            <span class="card__tag">Generative UI</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://yourzara.github.io/Project-Zara/" target="_blank" rel="noopener">Project Zara</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">An interactive web experience about motion, memory and generative UI &mdash; written in plain HTML, CSS and JS.</p>
+                        <footer class="card__foot">
+                            <span>@YourZara</span>
+                            <a class="card__src" href="https://github.com/YourZara/Project-Zara" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="lab">
+                        <div class="card__top">
+                            <span class="card__tag">Archive</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah.github.io/My_Work/" target="_blank" rel="noopener">AI-Augmented Archive</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">An earlier index of the work &mdash; &ldquo;Core Intelligence Systems&rdquo; and the legacy projects, collected on a single page before this vault existed.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/My_Work" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="lab">
+                        <div class="card__top">
+                            <span class="card__tag">Archive</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://jagdishsah.github.io/daya.github.io/" target="_blank" rel="noopener">First HTML</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">&ldquo;First Html In My Laptop&rdquo; &mdash; the page that started it, kept online as a college project. Every archive needs a starting point.</p>
+                        <footer class="card__foot">
+                            <span>@Jagdishsah</span>
+                            <a class="card__src" href="https://github.com/Jagdishsah/daya.github.io" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ============================= STUDY ============================= -->
+            <section class="group" id="study" data-cat="study">
+                <header class="group__head">
+                    <h2>Study &amp; Writing</h2>
+                    <span class="group__count">3</span>
+                    <p class="group__note">Course material and creative writing &mdash; the part of the archive that is not code.</p>
+                </header>
+
+                <div class="grid">
+                    <article class="card" data-cat="study">
+                        <div class="card__top">
+                            <span class="card__tag">Study notes</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://yourzara.github.io/Study/" target="_blank" rel="noopener">Study &middot; IOE 2nd Semester</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">Second-semester IOE material: Digital Logic, Object-Oriented Programming, and Electrical Circuits &amp; Machines, including the ECM-V2 portal.</p>
+                        <footer class="card__foot">
+                            <span>@YourZara</span>
+                            <a class="card__src" href="https://github.com/YourZara/Study" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="study">
+                        <div class="card__top">
+                            <span class="card__tag">Writing</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://yourzara.github.io/Poems/" target="_blank" rel="noopener">Poems</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">A creative writing collection &mdash; original poems plus the archived Eternal Memory chronicle.</p>
+                        <footer class="card__foot">
+                            <span>@YourZara</span>
+                            <a class="card__src" href="https://github.com/YourZara/Poems" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+
+                    <article class="card" data-cat="study">
+                        <div class="card__top">
+                            <span class="card__tag">Writing</span>
+                            <span class="card__badge">Live</span>
+                        </div>
+                        <h3 class="card__title"><a class="card__link" href="https://dayasah.github.io/Emotions_UnExpressed/" target="_blank" rel="noopener">Emotions Unexpressed</a><span class="card__arrow" aria-hidden="true">&#8599;</span></h3>
+                        <p class="card__desc">An interactive anthology of unspoken words, missed timelines and found peace &mdash; poetry laid out as a digital book.</p>
+                        <footer class="card__foot">
+                            <span>@DayaSah</span>
+                            <a class="card__src" href="https://github.com/DayaSah/Emotions_UnExpressed" target="_blank" rel="noopener">source</a>
+                        </footer>
+                    </article>
+                </div>
+            </section>
+
+            <div class="empty" id="empty" hidden>
+                Nothing matches <code id="empty-term"></code> yet. Try <em>nepse</em>, <em>pwa</em>, <em>festival</em> or <em>poems</em> &mdash; or press <kbd>/</kbd> to search again.
+            </div>
+        </div>
+
+        <!-- ============================ ACCOUNTS ============================ -->
+        <section class="wrap accounts" id="accounts">
+            <header class="group__head">
+                <h2>The four accounts</h2>
+                <span class="group__count">4</span>
+                <p class="group__note">Same person, four hats. The split is roughly: originals, main builds, NEPSE data, and the AI co-engineer.</p>
+            </header>
+
+            <div class="grid">
+                <a class="profile" href="https://github.com/Jagdishsah" target="_blank" rel="noopener">
+                    <span class="profile__handle">@Jagdishsah</span>
+                    <span class="profile__role">The original account &mdash; school projects, festival pages, the archive, and the source of this site.</span>
+                    <span class="profile__meta">6 live projects</span>
+                </a>
+                <a class="profile" href="https://github.com/Jagdishsah126" target="_blank" rel="noopener">
+                    <span class="profile__handle">@Jagdishsah126</span>
+                    <span class="profile__role">Main build account: PWAs, NEPSE tooling, and a fair number of Linux utilities.</span>
+                    <span class="profile__meta">6 live projects</span>
+                </a>
+                <a class="profile" href="https://github.com/DayaSah" target="_blank" rel="noopener">
+                    <span class="profile__handle">@DayaSah</span>
+                    <span class="profile__role">Data hat &mdash; NEPSE floorsheet analytics, trade explorers and the market terminal.</span>
+                    <span class="profile__meta">5 live projects</span>
+                </a>
+                <a class="profile" href="https://github.com/YourZara" target="_blank" rel="noopener">
+                    <span class="profile__handle">@YourZara</span>
+                    <span class="profile__role">An autonomous AI co-engineer: agent-driven builds, model comparisons and generative interfaces.</span>
+                    <span class="profile__meta">5 live projects</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <p>Index maintained by hand &middot; every link re-checked 3 November 2026.</p>
+            <p>
+                <a href="https://github.com/Jagdishsah/hyperlink" target="_blank" rel="noopener">Source</a> &middot;
+                <a href="https://jagdishsah.com.np" target="_blank" rel="noopener">Portfolio</a> &middot;
+                plain HTML, CSS and JS
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js" defer></script>
 </body>
 </html>
