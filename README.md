@@ -22,8 +22,8 @@ HTML, CSS and JavaScript; no framework, installation, external runtime dependenc
 | `catalogue.json` | The one source of truth for categories, profiles, project descriptions, canonical addresses and aliases. |
 | `index.template.html` | The static layout with catalogue placeholders. |
 | `tools/build-catalogue.js` | Generates and validates the complete progressive-enhancement HTML. Uses only Node's standard library. |
-| `index.html` | Generated, immediately browsable and deployable. Commit this file with the catalogue. |
-| `index.css` | Responsive layout, category accents, dark atlas design, and motion/accessibility styles. |
+| `index.html` and `assets/` | Generated, immediately browsable and deployable. Commit these with the catalogue and source. |
+| `index.css` | Responsive layout, category accents, editorial map-inspired design, and motion/accessibility styles. |
 | `script.js` | Search, combined filters, bookmarks, layout switching, sorting, discovery, and share links. |
 | `Calculator.html` | Existing local calculator demo. |
 | `CNAME` | Custom GitHub Pages domain. |
@@ -36,7 +36,7 @@ node tools/build-catalogue.js --check
 node --test tests/*.test.js
 ```
 
-The generator validates unique destination IDs and HTTPS addresses, category and profile references, and alias labels. Counts are derived automatically, so no manual badge edits are needed. Only add a public source link when it is actually public; a public site does not imply that its repository is public.
+The generator validates unique destination IDs and HTTPS addresses, category and profile references, and alias labels. It also produces content-hashed CSS and JavaScript in `assets/` so an updated HTML page cannot accidentally load a stale cached script. Commit the generated assets with index.html; keep older published asset versions while cached pages may still refer to them. Counts are derived automatically, so no manual badge edits are needed. Only add a public source link when it is actually public; a public site does not imply that its repository is public.
 
 Preview using `python3 -m http.server 8000` and open localhost:8000, or open `index.html` directly. Clipboard and share links are intended for the public HTTPS site.
 
