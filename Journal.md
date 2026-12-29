@@ -2,7 +2,7 @@
 
 ## 2026-12-29 — Field-guide visual redesign
 
-Replaced the dark vault styling with an editorial atlas: cobalt typography, pale map-grid paper, a high-contrast inventory panel, category colors and compact printed-index cards. Preserved the generated catalogue, all 46 working addresses, keyboard/accessibility behavior, saved projects and filters. Responsive layout retains readable columns down to a single mobile column.
+Replaced the dark vault styling with an editorial atlas: cobalt typography, pale map-grid paper, a high-contrast inventory panel, category colors and compact printed-index cards. Preserved the generated catalogue, all 46 working addresses, keyboard/accessibility behavior, saved projects and filters. Responsive layout retains readable columns down to a single mobile column. A public smoke check of the first Atlas release revealed new HTML being served with a cached, older script; the generator now fingerprints CSS and JS using their content hashes so the generated page loads the matching versions.
 
 ## 2026-12-29 — Project Atlas
 

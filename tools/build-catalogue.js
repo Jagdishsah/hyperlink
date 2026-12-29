@@ -1,6 +1,7 @@
 "use strict";
 const fs = require("node:fs");
 const path = require("node:path");
+const crypto = require("node:crypto");
 const root = path.resolve(__dirname, "..");
 const escape = value => String(value).replace(/[&<>"']/g, char => ({
   "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
@@ -29,7 +30,15 @@ function validate(catalogue) {
   }
   return addresses.size;
 }
-function render(catalogue, template) {
+function assetData() {
+  return Object.fromEntries(["index.css","script.js"].map((source,i)=>{
+    const bytes=fs.readFileSync(path.join(root,source));
+    const hash=crypto.createHash("sha256").update(bytes).digest("hex").slice(0,12);
+    const ext=path.extname(source);
+    return [i===0?"CSS":"JS",{file:"assets/atlas-"+hash+ext,bytes}];
+  }));
+}
+function render(catalogue, template, assets=assetData()) {
   const addresses = validate(catalogue);
   const owners = new Map(catalogue.accounts.map(a => [a.id, a.name]));
   const short = {hubs:"Hubs",apps:"Apps",nepse:"NEPSE",occasions:"Occasions",lab:"Lab",study:"Study"};
@@ -48,6 +57,7 @@ function render(catalogue, template) {
   }
   const values = {
     TOTAL: catalogue.cards.length, ADDRESSES: addresses, ACCOUNTS: catalogue.accounts.length,
+    CSS: escape(assets.CSS.file), JS: escape(assets.JS.file),
     DATE: new Date(catalogue.checkedOn+"T00:00:00Z").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric",timeZone:"UTC"}),
     NAV: catalogue.categories.map(c=>'<a href="#'+c.id+'">'+escape(short[c.id]||c.name)+'</a>').join(""),
     CHIPS: catalogue.categories.map(c=>'<button type="button" data-category="'+c.id+'" aria-pressed="false">'+escape(short[c.id]||c.name)+' <span>'+catalogue.cards.filter(p=>p.category===c.id).length+'</span></button>').join(""),
@@ -61,19 +71,27 @@ function render(catalogue, template) {
   };
   return template.replace(/\{\{([A-Z]+)\}\}/g,(_,key)=>Object.hasOwn(values,key)?String(values[key]):(()=>{throw Error("Unknown template token "+key)})());
 }
-function generate() {
+function generate(assets=assetData()) {
   const data=JSON.parse(fs.readFileSync(path.join(root,"catalogue.json"),"utf8"));
   const template=fs.readFileSync(path.join(root,"index.template.html"),"utf8");
-  return render(data,template);
+  return render(data,template,assets);
 }
 if(require.main===module) {
-  const expected=generate(), target=path.join(root,"index.html");
+  const assets=assetData(), expected=generate(assets), target=path.join(root,"index.html");
   if(process.argv.includes("--check")) {
-    if(fs.readFileSync(target,"utf8")!==expected) { console.error("Run node tools/build-catalogue.js to update index.html"); process.exitCode=1; }
-    else console.log("Generated index matches catalogue.");
+    const assetsCurrent=Object.values(assets).every(({file,bytes})=>{
+      const target=path.join(root,file);
+      return fs.existsSync(target)&&fs.readFileSync(target).equals(bytes);
+    });
+    if(fs.readFileSync(target,"utf8")!==expected||!assetsCurrent) {
+      console.error("Run node tools/build-catalogue.js to regenerate index.html and versioned assets");
+      process.exitCode=1;
+    } else console.log("Generated index and versioned assets match catalogue and source.");
   } else {
+    fs.mkdirSync(path.join(root,"assets"),{recursive:true});
+    for(const {file,bytes} of Object.values(assets)) fs.writeFileSync(path.join(root,file),bytes);
     fs.writeFileSync(target,expected);
-    console.log("Generated project atlas.");
+    console.log("Generated project atlas with versioned assets.");
   }
 }
-module.exports={validate,render,generate};
+module.exports={validate,render,generate,assetData};
