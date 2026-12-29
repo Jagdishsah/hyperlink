@@ -1,5 +1,12 @@
 # Journal
 
+## 2026-12-29 — Project Atlas
+
+Expanded the verified directory from 23 cards to 39 destinations and 46 checked addresses, preserving the local calculator, custom domain and no-JavaScript access. Grouped verified redirect aliases rather than duplicating projects; omitted the unavailable deployments and did not publish any private repository links.
+
+Added a single JSON catalogue and deterministic HTML generator, six sections, combined searches and filters, profile and status filters, sort controls, grid/list view, device-local saved projects, surprise discovery, and shareable filter URLs. Counts now come from catalogue data. Validation and simulated interaction tests pass locally; the public-browser smoke check follows the GitHub Pages deployment.
+
+
 ## 2026-11-03 — Rebuild the link index around verified live deployments, drop the cricket demo
 
 Audited `@Jagdishsah`, `@Jagdishsah126`, `@DayaSah` and `@YourZara` via the GitHub API, then checked every candidate deployment with a real HTTP request. 22 deployments answer 200; `to-do-mu-teal.vercel.app` returns 404 and was left out.

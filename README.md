@@ -1,92 +1,47 @@
-# Hyperlink
+# Project Atlas — Hyperlink
 
-The source for **[url.jagdishsah.com.np](https://url.jagdishsah.com.np/)** — one page listing everything I have shipped across four GitHub accounts, with every card opening the running site rather than a screenshot of it.
+Source for **[url.jagdishsah.com.np](https://url.jagdishsah.com.np/)**, a browsable map of the public project ecosystem.
 
-22 deployments are live and answering, plus one local demo that lives in this repo.
+The 29 December 2026 catalogue includes **39 destinations and 46 checked web addresses**, including seven verified redirect/alternate addresses and the local calculator. These are links that reached a page or redirect during the audit, not a continuous uptime promise or a full functionality audit. Aliases have their own links but do not inflate the destination count.
 
-Plain HTML, CSS and JavaScript. No framework, no build step, no dependencies, no webfonts.
+## Explore
 
-## Files
+- Six sections: Hubs & Portfolios, Apps & Tools, NEPSE & Market Data, Occasions & Personal, Lab & Experiments, and Study & Writing.
+- Search by words, project, technology, profile, or URL; combine category, profile, and project-status filters.
+- Grid or list view, A–Z or Z–A sorting within sections, and shareable filter URLs.
+- Save favorites locally on the current device. Surprise Me highlights a matching destination without automatically opening it.
+- Expand a card's alternate addresses; open the canonical site or its public GitHub source separately.
+- Keyboard navigation, visible focus, live result counts, and reduced-motion support.
 
-| File | What it does |
+HTML, CSS and JavaScript; no framework, installation, external runtime dependency, or API. Everything is visible and links work if JavaScript is disabled. The existing calculator and custom domain are preserved.
+
+## Files and maintenance
+
+| File | Purpose |
 | --- | --- |
-| `index.html` | The whole index: 23 project cards in five sections, plus the account list |
-| `index.css` | Design tokens, layout, card grid, category accents, reduced-motion handling |
-| `script.js` | Search with live counts, `/` shortcut, empty state, active-section navigation |
-| `Calculator.html` | The local calculator demo, linked from the Apps section |
-| `CNAME` | Custom domain for GitHub Pages |
+| `catalogue.json` | The one source of truth for categories, profiles, project descriptions, canonical addresses and aliases. |
+| `index.template.html` | The static layout with catalogue placeholders. |
+| `tools/build-catalogue.js` | Generates and validates the complete progressive-enhancement HTML. Uses only Node's standard library. |
+| `index.html` | Generated, immediately browsable and deployable. Commit this file with the catalogue. |
+| `index.css` | Responsive layout, category accents, dark atlas design, and motion/accessibility styles. |
+| `script.js` | Search, combined filters, bookmarks, layout switching, sorting, discovery, and share links. |
+| `Calculator.html` | Existing local calculator demo. |
+| `CNAME` | Custom GitHub Pages domain. |
 
-`script.js` is progressive enhancement only. With JavaScript disabled every card is still visible and every link still works; only search and the nav highlight go away.
-
-## The index
-
-### Apps & Tools
-
-- [Canteen](https://canteen-wrc.vercel.app/) — zero-cloud PWA for hostellers, everything client-side
-- [My Expenditure](https://my-finance-omega-ecru.vercel.app) — offline-first NPR tracker for cash, banks, wallets and investments
-- [Smart Money Trade Explorer](https://mongodb-liart-iota.vercel.app) — browser view over stored NEPSE trades
-- [Nepal Mobile Store](https://jagdishsah.github.io/Nepal_Mobile_store/) — Grade 12 Computer Science project, 2081 BS
-- [Nepal Mobile Store, Redesigned](https://jagdishsah.github.io/Redesigned_Nepal_Mobile_store/) — the same shop with a cleaner catalogue
-- [Simple Calculator](Calculator.html) — one HTML file, digit buttons wired to a result field
-
-### NEPSE & Market Data
-
-- [NEPSE Broker Flow Visualizer](https://jagdishsah126.github.io/nepse-floorsheet-archive-Visual/) — stock-wise and broker-wise net kitta trends, static
-- [NEPSE Floorsheet Analytics](https://floorsheet.vercel.app) — floorsheet analytics on a CockroachDB dataset
-- [NEPSE Floorsheet Visualizer](https://floorshet-visual.vercel.app) — interactive floorsheet viewer
-- [NEPSE AI Intelligence](https://yourzara.github.io/Nepse-AI-Intelligence/) — index of the NEPSE stack across three accounts
-- [NEPSE Terminal](https://dayasah.github.io/HomePage/) — start page that doubles as a market dashboard
-
-### Occasions & Personal
-
-- [Happy Rose Day 2026](https://rose.jagdishsah.com.np/) — greeting page on its own subdomain
-- [Propose Day](https://jagdishsah.github.io/Propose_Day/) — static page made for friends
-- [Happy Tihar](https://jagdishsah126.github.io/Happy-Tihar/) — interactive festival page in plain HTML, CSS and JS
-- [Krishna Janmashtami](https://janmashtami.jagdishsah.com.np/) — Bhagavad Gita meditative sanctuary
-- [Merge Conflict Over Coffee](https://askher.jagdishsah.com.np/) — a one-off site with a git joke in the name
-
-### Lab & Experiments
-
-- [Same-Prompt Experiment](https://yourzara.github.io/Same-Prompt-Experiment/) — one prompt, several AI models, raw output side by side
-- [Project Zara](https://yourzara.github.io/Project-Zara/) — interactive experiment in motion and generative UI
-- [AI-Augmented Archive](https://jagdishsah.github.io/My_Work/) — the earlier index of the work
-- [First HTML](https://jagdishsah.github.io/daya.github.io/) — the first page built on this laptop, kept online
-
-### Study & Writing
-
-- [Study, IOE 2nd Semester](https://yourzara.github.io/Study/) — Digital Logic, OOP, and Electrical Circuits & Machines
-- [Poems](https://yourzara.github.io/Poems/) — poems and the archived Eternal Memory chronicle
-- [Emotions Unexpressed](https://dayasah.github.io/Emotions_UnExpressed/) — poetry laid out as a digital book
-
-## Accounts
-
-| Account | Role |
-| --- | --- |
-| [@Jagdishsah](https://github.com/Jagdishsah) | Originals, school projects, festival pages, this repo |
-| [@Jagdishsah126](https://github.com/Jagdishsah126) | Main builds: PWAs, NEPSE tooling, Linux utilities |
-| [@DayaSah](https://github.com/DayaSah) | NEPSE data work: floorsheet analytics, trade explorers |
-| [@YourZara](https://github.com/YourZara) | AI co-engineer: agent-driven builds and experiments |
-
-## Running it locally
-
-No install step. Any static server works:
+No build step is required for GitHub Pages or visitors. When adding or editing a destination, update `catalogue.json` and generate:
 
 ```bash
-python3 -m http.server 8000
-# open http://localhost:8000
+node tools/build-catalogue.js
+node tools/build-catalogue.js --check
+node --test tests/*.test.js
 ```
 
-Opening `index.html` directly from the filesystem also works, since nothing is fetched over XHR.
+The generator validates unique destination IDs and HTTPS addresses, category and profile references, and alias labels. Counts are derived automatically, so no manual badge edits are needed. Only add a public source link when it is actually public; a public site does not imply that its repository is public.
 
-## Adding a project
+Preview using `python3 -m http.server 8000` and open localhost:8000, or open `index.html` directly. Clipboard and share links are intended for the public HTTPS site.
 
-1. Copy an existing `<article class="card">` inside the right `<section>` in `index.html`.
-2. Update the link, the `card__tag` label, the description, the owner handle and the source link.
-3. Add `data-cat="apps|nepse|occasions|lab|study"` so the card picks up its accent colour.
-4. Bump the section's `group__count` badge and the totals: the hero eyebrow, `Browse all N` and the status line.
+## Link snapshot and limitations
 
-Search indexes card text at runtime, so a new card is searchable with no further changes.
+Source audit: 29 December 2026. The original live index, linked GitHub project metadata, portfolio branches and live page checks were used to curate the catalogue. A rendered landing page does not prove that every backend operation works. Previews and historical projects are labeled separately. The To-Do Vercel deployment returned 404, the Home subdomain did not connect, and the Project Zara Pages alias timed out; those three are not included as working links. Project Zara's verified custom-domain URL is used instead.
 
-## Link status
-
-Every URL here was checked with an HTTP request on **3 November 2026**. One project was left out because its deployment no longer answers: `to-do-mu-teal.vercel.app` returns 404.
+The catalogue can be checked by a person periodically; do not present the audit date as an automated current status.

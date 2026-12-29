@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jagdish Sah — Project Atlas</title>
+    <meta name="description" content="An interactive atlas of {{TOTAL}} destinations across four linked GitHub profiles: local-first apps, NEPSE tooling, creative experiments and study resources.">
+    <meta name="author" content="Jagdish Sah">
+    <meta name="theme-color" content="#08090c">
+    <link rel="canonical" href="https://url.jagdishsah.com.np/">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Jagdish Sah — Project Atlas">
+    <meta property="og:description" content="{{TOTAL}} destinations and {{ADDRESSES}} checked addresses in one interactive catalogue.">
+    <meta property="og:url" content="https://url.jagdishsah.com.np/">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='9' fill='%2338e1ff'/%3E%3C/svg%3E">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <a class="skip" href="#explore">Skip to the projects</a>
+    <header class="topbar">
+        <div class="wrap topbar__inner">
+            <a class="brand" href="#top"><span class="brand__dot" aria-hidden="true"></span><span>jagdish<span class="brand__dim"> / atlas</span></span></a>
+            <nav class="nav" aria-label="Sections">{{NAV}}<a href="#accounts">Accounts</a></nav>
+            <div class="search" id="search-box" hidden>
+                <svg class="search__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+                <input id="q" type="search" placeholder="Search projects" autocomplete="off" spellcheck="false" aria-label="Search projects">
+                <kbd aria-hidden="true">/</kbd>
+            </div>
+        </div>
+    </header>
+    <main id="top">
+        <section class="hero">
+            <div class="wrap atlas-hero">
+                <div class="hero__inner">
+                    <p class="eyebrow"><span>PROJECT ATLAS</span><span>Snapshot · {{DATE}}</span></p>
+                    <h1>Everything I build,<br><em>live in one place.</em></h1>
+                    <p class="lede">A map of a growing digital universe: market intelligence for Nepal, tools that solve everyday problems, creative worlds and the experiments that started it all.</p>
+                    <div class="hero__actions">
+                        <a class="btn btn--primary" href="#explore">Explore the atlas ↓</a>
+                        <a class="btn" href="https://jagdishsah.com.np/" target="_blank" rel="noopener">Portfolio ↗</a>
+                        <button class="btn" id="hero-discover" type="button" hidden>✦ Surprise me</button>
+                    </div>
+                </div>
+                <aside class="atlas-panel" aria-label="Catalogue overview">
+                    <div class="atlas-orbit" aria-hidden="true"><span></span><span></span><span></span><i>✦</i></div>
+                    <p class="panel-kicker">THE MAP TODAY</p>
+                    <div class="panel-stat"><strong>{{TOTAL}}</strong><span>destinations</span></div>
+                    <div class="panel-grid"><div><b>{{ADDRESSES}}</b><span>checked addresses</span></div><div><b>{{ACCOUNTS}}</b><span>linked profiles</span></div></div>
+                    <p class="panel-note">One destination, one card. Redirects live under alternate addresses.</p>
+                </aside>
+            </div>
+        </section>
+        <div class="wrap groups" id="explore">
+            <section class="explorer" id="explorer-controls" aria-label="Explore and filter projects" hidden>
+                <div class="explorer__heading"><div><p class="panel-kicker">FIND YOUR NEXT STOP</p><h2>Explore the atlas</h2></div><button id="discover" class="btn" type="button">✦ Surprise me</button></div>
+                <div class="chips" id="categories" role="group" aria-label="Project category"><button type="button" data-category="all" aria-pressed="true">All <span>{{TOTAL}}</span></button>{{CHIPS}}</div>
+                <div class="explorer__filters">
+                    <label>Profile<select id="owner"><option value="all">All profiles</option>{{OWNERS}}</select></label>
+                    <label>Project type<select id="state"><option value="all">All statuses</option>{{STATES}}</select></label>
+                    <label>Sort within sections<select id="sort"><option value="default">Catalogue order</option><option value="az">Title A–Z</option><option value="za">Title Z–A</option></select></label>
+                    <div class="view-controls" role="group" aria-label="Display layout"><button type="button" data-view="grid" aria-pressed="true">▦ Grid</button><button type="button" data-view="list" aria-pressed="false">☰ List</button></div>
+                </div>
+                <div class="explorer__actions"><button id="saved-only" type="button" aria-pressed="false">☆ Saved <span id="saved-count">0</span></button><button id="share-view" type="button">↗ Copy filtered link</button><button id="reset" type="button">Reset filters</button><span class="explorer__hint" id="feedback" role="status"></span></div>
+            </section>
+            <p class="status" id="status" role="status" aria-live="polite">Showing all {{TOTAL}} destinations</p>
+            <noscript><p class="panel-note nojs-note">All destinations and alternate addresses are visible below. Enable JavaScript for filters, bookmarks and surprise discovery.</p></noscript>
+            {{GROUPS}}
+            <div class="empty" id="empty" hidden><strong>No destinations match.</strong><p>Try another search or reset the filters.</p><button id="empty-reset" class="btn" type="button">Show everything</button></div>
+        </div>
+        <section class="wrap accounts" id="accounts">
+            <header class="group__head"><h2>The linked GitHub profiles</h2><span class="group__count">{{ACCOUNTS}}</span><p class="group__note">Four connected parts of this portfolio ecosystem, from older academic work to the market-data and AI-assisted builds.</p></header>
+            <div class="grid">{{PROFILES}}</div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="wrap footer__inner">
+            <p>Link snapshot: {{DATE}} · reachable pages and redirects, not a continuous uptime monitor or a full functional audit.</p>
+            <p><a href="https://github.com/Jagdishsah/hyperlink" target="_blank" rel="noopener">Source</a> · <a href="https://jagdishsah.com.np/" target="_blank" rel="noopener">Portfolio</a> · <a href="catalogue.json" target="_blank" rel="noopener">Catalogue JSON</a></p>
+        </div>
+    </footer>
+    <script src="script.js" defer></script>
+</body>
+</html>

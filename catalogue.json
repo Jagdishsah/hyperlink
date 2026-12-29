@@ -1,0 +1,571 @@
+{
+  "checkedOn": "2026-12-29",
+  "categories": [
+    {
+      "id": "hubs",
+      "name": "Hubs & Portfolios",
+      "note": "Start anywhere: this index, changing portfolios, the archive and creative workspaces."
+    },
+    {
+      "id": "apps",
+      "name": "Apps & Tools",
+      "note": "Local-first software, student utilities and the early web builds."
+    },
+    {
+      "id": "nepse",
+      "name": "NEPSE & Market Data",
+      "note": "From raw floorsheet ingestion to visual analysis, market journals and screeners."
+    },
+    {
+      "id": "occasions",
+      "name": "Occasions & Personal",
+      "note": "Festivals, playful experiments and small websites made for a moment."
+    },
+    {
+      "id": "lab",
+      "name": "Lab & Experiments",
+      "note": "Generative interfaces, simulated universes and controlled AI experiments."
+    },
+    {
+      "id": "study",
+      "name": "Study & Writing",
+      "note": "Learning resources, original writing, and the projects that started everything."
+    }
+  ],
+  "accounts": [
+    {
+      "id": "jagdishsah126",
+      "name": "Jagdishsah126",
+      "role": "Main portfolio, market data, PWAs and tools."
+    },
+    {
+      "id": "jagdishsah",
+      "name": "Jagdishsah",
+      "role": "Early work, academic builds, personal and creative experiments."
+    },
+    {
+      "id": "dayasah",
+      "name": "DayaSah",
+      "role": "NEPSE research, data explorers and the market terminal."
+    },
+    {
+      "id": "yourzara",
+      "name": "YourZara",
+      "role": "AI co-engineering, study resources and generative experiences."
+    }
+  ],
+  "cards": [
+    {
+      "id": "main-portfolio",
+      "category": "hubs",
+      "owner": "jagdishsah126",
+      "title": "Jagdish’s portfolio",
+      "url": "https://jagdishsah.com.np/",
+      "kind": "Portfolio",
+      "description": "The main personal domain rotates between distinct visual experiences, with projects, journey, CV and NEPSE research.",
+      "source": "https://github.com/jagdishsah126/jagdishsah126",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://www.jagdishsah.com.np/",
+          "label": "www redirect"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "postcard",
+      "category": "hubs",
+      "owner": "jagdishsah126",
+      "title": "Postcards from Nepal",
+      "url": "https://postcard.jagdishsah.com.np/",
+      "kind": "Portfolio",
+      "description": "Flip the Pokhara postcard, change sunrise to moonrise, and follow five stops through Nepal alongside the project index.",
+      "source": "https://github.com/jagdishsah126/jagdishsah126",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://swarm.jagdishsah.com.np/",
+          "label": "Swarm address (redirect observed)"
+        }
+      ],
+      "featured": true
+    },
+    {
+      "id": "legacy-portfolio",
+      "category": "hubs",
+      "owner": "jagdishsah126",
+      "title": "Legacy portfolio",
+      "url": "https://legacy.jagdishsah.com.np/",
+      "kind": "Portfolio",
+      "description": "The earlier professional portfolio: 27 projects, CV, academic journey and GitHub profile links.",
+      "source": "https://github.com/jagdishsah126/jagdishsah126",
+      "status": "Archive",
+      "aliases": []
+    },
+    {
+      "id": "link-vault",
+      "category": "hubs",
+      "owner": "jagdishsah",
+      "title": "Live project index",
+      "url": "https://url.jagdishsah.com.np/",
+      "kind": "Directory",
+      "description": "This page: a browsable index of the linked ecosystem, with working destinations and source links.",
+      "source": "https://github.com/Jagdishsah/hyperlink",
+      "status": "This site",
+      "aliases": []
+    },
+    {
+      "id": "shared-archive",
+      "category": "hubs",
+      "owner": "jagdishsah126",
+      "title": "The Shared Archive",
+      "url": "https://jagdishsah126.github.io/ChatGPT/",
+      "kind": "Creative archive",
+      "description": "An interactive notebook and laboratory bringing conversation ideas to life through 12 experiments, reading tools and Orbit focus sessions.",
+      "source": null,
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "zara-profile",
+      "category": "hubs",
+      "owner": "yourzara",
+      "title": "Zara — AI co-engineer",
+      "url": "https://myzara.us.ci/",
+      "kind": "Profile",
+      "description": "A profile and project hub about agent-driven development and human–AI collaboration.",
+      "source": "https://github.com/YourZara/YourZara",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "zara-portfolio",
+      "category": "hubs",
+      "owner": "yourzara",
+      "title": "Zara portfolio",
+      "url": "https://yourzara.github.io/Portfolio/",
+      "kind": "Portfolio",
+      "description": "GitHub-powered portfolio shell for linked projects and skills; data population was not independently verified.",
+      "source": "https://github.com/YourZara/Portfolio",
+      "status": "Preview",
+      "aliases": []
+    },
+    {
+      "id": "old-archive",
+      "category": "hubs",
+      "owner": "jagdishsah",
+      "title": "AI-augmented archive",
+      "url": "https://jagdishsah.github.io/My_Work/",
+      "kind": "Earlier index",
+      "description": "An older index of AI-assisted builds and financial systems, explicitly under construction.",
+      "source": "https://github.com/Jagdishsah/My_Work",
+      "status": "Archive",
+      "aliases": []
+    },
+    {
+      "id": "canteen",
+      "category": "apps",
+      "owner": "jagdishsah126",
+      "title": "WRC Hostel Canteen",
+      "url": "https://canteen-wrc.vercel.app/",
+      "kind": "Offline PWA",
+      "description": "Nepali-calendar daily meal tracking and monthly NPR bills without a server or account.",
+      "source": "https://github.com/jagdishsah126/Canteen",
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "canteen-admin",
+      "category": "apps",
+      "owner": "jagdishsah126",
+      "title": "WRC Canteen Manager",
+      "url": "https://wrc-canteen-admin.vercel.app/",
+      "kind": "Admin PWA",
+      "description": "Offline operator-side PWA with students, auto-marked meals, extras, monthly bills and backups.",
+      "source": "https://github.com/jagdishsah126/WRC_Canteen_AdminSide",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "my-finance",
+      "category": "apps",
+      "owner": "jagdishsah126",
+      "title": "My Expenditure",
+      "url": "https://my-finance-omega-ecru.vercel.app/",
+      "kind": "Finance PWA",
+      "description": "Offline-first personal finance ledger for NPR cash, banks, wallets and investments; still under development.",
+      "source": "https://github.com/jagdishsah126/My_Expenditure",
+      "status": "Preview",
+      "aliases": []
+    },
+    {
+      "id": "mobile-store",
+      "category": "apps",
+      "owner": "jagdishsah",
+      "title": "Nepal Mobile Store",
+      "url": "https://jagdishsah.github.io/Nepal_Mobile_store/",
+      "kind": "Coursework",
+      "description": "An original Grade 12 computer science project: a small smartphone storefront in plain HTML and CSS.",
+      "source": "https://github.com/Jagdishsah/Nepal_Mobile_store",
+      "status": "Archive",
+      "aliases": []
+    },
+    {
+      "id": "mobile-store-redesigned",
+      "category": "apps",
+      "owner": "jagdishsah",
+      "title": "Nepal Mobile Store — redesigned",
+      "url": "https://jagdishsah.github.io/Redesigned_Nepal_Mobile_store/",
+      "kind": "Storefront",
+      "description": "A rebuilt version of the coursework with a product catalogue, NPR pricing and clearer navigation.",
+      "source": "https://github.com/Jagdishsah/Redesigned_Nepal_Mobile_store",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "calculator",
+      "category": "apps",
+      "owner": "jagdishsah",
+      "title": "Simple Calculator",
+      "url": "https://url.jagdishsah.com.np/Calculator.html",
+      "kind": "Local demo",
+      "description": "A tiny browser calculator kept alongside this site; direct local link works without JavaScript enhancements to the directory.",
+      "source": "https://github.com/Jagdishsah/hyperlink/blob/main/Calculator.html",
+      "status": "Local demo",
+      "aliases": [],
+      "localHref": "Calculator.html"
+    },
+    {
+      "id": "broker-flow",
+      "category": "nepse",
+      "owner": "jagdishsah126",
+      "title": "NEPSE Broker Flow Visualizer",
+      "url": "https://jagdishsah126.github.io/nepse-floorsheet-archive-Visual/",
+      "kind": "Data visualization",
+      "description": "Stock-to-broker and broker-to-stock views of net quantities and cash, reading data directly from the public archive.",
+      "source": "https://github.com/jagdishsah126/nepse-floorsheet-archive-Visual",
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "floorsheet-analytics",
+      "category": "nepse",
+      "owner": "dayasah",
+      "title": "NEPSE Floorsheet Analytics",
+      "url": "https://floorsheet.vercel.app/",
+      "kind": "Analytics",
+      "description": "Raw floorsheet, broker analytics, scrip analytics and multi-day flow on a database-backed dataset.",
+      "source": "https://github.com/DayaSah/Floorsheet_cockroachlabs",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "floorsheet-visual",
+      "category": "nepse",
+      "owner": "dayasah",
+      "title": "NEPSE Floorsheet Visualizer",
+      "url": "https://floorshet-visual.vercel.app/",
+      "kind": "Analytics",
+      "description": "Market radar, symbol and broker views, trading patterns, a broker network and related data visualizations.",
+      "source": "https://github.com/DayaSah/Floorshet_Visual_By_retotal",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "trade-explorer",
+      "category": "nepse",
+      "owner": "dayasah",
+      "title": "Smart Money Trade Explorer",
+      "url": "https://mongodb-liart-iota.vercel.app/",
+      "kind": "Data explorer",
+      "description": "Filter stored trading records by stock, broker and date; the data-fetch result was not independently tested.",
+      "source": "https://github.com/DayaSah/mongodb",
+      "status": "Preview",
+      "aliases": []
+    },
+    {
+      "id": "nepse-ai",
+      "category": "nepse",
+      "owner": "yourzara",
+      "title": "NEPSE AI Intelligence",
+      "url": "https://nepse.myzara.us.ci/",
+      "kind": "Project hub",
+      "description": "The central map connecting ingestion, storage, analysis and deployments across the NEPSE ecosystem.",
+      "source": "https://github.com/YourZara/Nepse-AI-Intelligence",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://yourzara.github.io/Nepse-AI-Intelligence/",
+          "label": "GitHub Pages redirect"
+        }
+      ]
+    },
+    {
+      "id": "nepse-terminal",
+      "category": "nepse",
+      "owner": "dayasah",
+      "title": "NEPSE Terminal",
+      "url": "https://dayasah.github.io/HomePage/",
+      "kind": "Dashboard",
+      "description": "A browser start page with market utility links, trade history, intelligence tools and terminal controls.",
+      "source": "https://github.com/DayaSah/HomePage",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "smc-dashboard",
+      "category": "nepse",
+      "owner": "yourzara",
+      "title": "NEPSE SMC Dashboard",
+      "url": "https://yourzara.github.io/nepse-smc-dashboard/",
+      "kind": "Screener",
+      "description": "A daily broker-flow and market-structure screener with watchlist, history, backtest and freshness indicator. Not investment advice.",
+      "source": "https://github.com/YourZara/nepse-smc-dashboard",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "auto-trade-info",
+      "category": "nepse",
+      "owner": "dayasah",
+      "title": "NEPSE Auto Trade Info",
+      "url": "https://dayasah.github.io/Nepse_Auto_Trade_Info/",
+      "kind": "Research journal",
+      "description": "Date-based market journals and clean OHLCV data with search and a searchable history.",
+      "source": "https://github.com/DayaSah/Nepse_Auto_Trade_Info",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "rose",
+      "category": "occasions",
+      "owner": "jagdishsah",
+      "title": "Living Rose Garden",
+      "url": "https://rose.jagdishsah.com.np/",
+      "kind": "Creative greeting",
+      "description": "A rose built from code, with linked garden and memory experiences; the original Rose Day page remains part of its story.",
+      "source": "https://github.com/Jagdishsah/Happy_Rose_Day",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "propose",
+      "category": "occasions",
+      "owner": "jagdishsah",
+      "title": "Propose Day",
+      "url": "https://jagdishsah.github.io/Propose_Day/",
+      "kind": "Greeting",
+      "description": "A lightweight interactive page for Propose Day, made for friends.",
+      "source": "https://github.com/Jagdishsah/Propose_Day",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "tihar",
+      "category": "occasions",
+      "owner": "jagdishsah126",
+      "title": "Happy Tihar",
+      "url": "https://jagdishsah126.github.io/Happy-Tihar/",
+      "kind": "Festival",
+      "description": "An interactive five-day story of light in HTML, CSS and JavaScript.",
+      "source": "https://github.com/jagdishsah126/Happy-Tihar",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "janmashtami",
+      "category": "occasions",
+      "owner": "jagdishsah126",
+      "title": "Janmashtami Sanctuary",
+      "url": "https://janmashtami.jagdishsah.com.np/",
+      "kind": "Festival",
+      "description": "A quiet Bhagavad Gita meditative sanctuary with chapters and a final diya release.",
+      "source": "https://github.com/jagdishsah126/Happy-Krishna-Janmashtami",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "ask-her",
+      "category": "occasions",
+      "owner": "jagdishsah126",
+      "title": "Merge Conflict Over Coffee",
+      "url": "https://askher.jagdishsah.com.np/",
+      "kind": "Personal",
+      "description": "A playful developer-themed interactive page that turns a question into a small web experience.",
+      "source": "https://github.com/jagdishsah126/merge-conflict-with-love",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "prompt",
+      "category": "lab",
+      "owner": "yourzara",
+      "title": "Same Prompt, Many Models",
+      "url": "https://prompt.myzara.us.ci/",
+      "kind": "AI experiment",
+      "description": "Compare raw, unmodified results from four models across two identical-prompt rounds.",
+      "source": "https://github.com/YourZara/Same-Prompt-Experiment",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://yourzara.github.io/Same-Prompt-Experiment/",
+          "label": "GitHub Pages redirect"
+        }
+      ]
+    },
+    {
+      "id": "project-zara",
+      "category": "lab",
+      "owner": "yourzara",
+      "title": "Project Zara",
+      "url": "https://project.myzara.us.ci/",
+      "kind": "Generative UI",
+      "description": "An interactive sanctuary centered on motion, memory, a starfield and a constellation of ideas.",
+      "source": "https://github.com/YourZara/Project-Zara",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "warp-drive",
+      "category": "lab",
+      "owner": "yourzara",
+      "title": "Stellar Voyage — Warp Drive",
+      "url": "https://warp-drive.myzara.us.ci/",
+      "kind": "Simulation",
+      "description": "A flyable space simulator with 604 known worlds, a galaxy map, exploration and a discovery logbook.",
+      "source": "https://github.com/YourZara/Warp-Drive",
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "solar-system",
+      "category": "lab",
+      "owner": "yourzara",
+      "title": "Solar System",
+      "url": "https://solar.myzara.us.ci/",
+      "kind": "3D orrery",
+      "description": "An interactive solar system with time controls, scale and a guided view. WebGL2 is required for 3D rendering.",
+      "source": "https://github.com/YourZara/solar-system",
+      "status": "Requires WebGL2",
+      "aliases": []
+    },
+    {
+      "id": "seria",
+      "category": "lab",
+      "owner": "jagdishsah",
+      "title": "Seria — laboratory of possibilities",
+      "url": "https://jagdishsah.github.io/Seria/",
+      "kind": "Creative lab",
+      "description": "A space for questions, art, systems and open-ended experiments without needing to turn each one into a product.",
+      "source": "https://github.com/Jagdishsah/Seria",
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "study-second",
+      "category": "study",
+      "owner": "yourzara",
+      "title": "IOE Study — second semester",
+      "url": "https://study.myzara.us.ci/",
+      "kind": "Study resources",
+      "description": "Digital Logic, Object-Oriented Programming and Electrical Circuits & Machines notes, examples and solved papers.",
+      "source": "https://github.com/YourZara/Study",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://yourzara.github.io/Study/",
+          "label": "GitHub Pages redirect"
+        }
+      ]
+    },
+    {
+      "id": "study-third",
+      "category": "study",
+      "owner": "yourzara",
+      "title": "IOE Study — third semester",
+      "url": "https://yourzara.github.io/3rd_sem/",
+      "kind": "Study resources",
+      "description": "Searchable collection of third-semester material including Computer Graphics, microprocessor simulations and resources.",
+      "source": "https://github.com/YourZara/3rd_sem",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "temp-host",
+      "category": "study",
+      "owner": "yourzara",
+      "title": "Mid-Point Ellipse Algorithm",
+      "url": "https://temp.myzara.us.ci/",
+      "kind": "Presentation",
+      "description": "A temporary academic presentation site for the Computer Graphics midpoint ellipse drawing algorithm.",
+      "source": "https://github.com/YourZara/TempHost",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
+      "id": "poems",
+      "category": "study",
+      "owner": "yourzara",
+      "title": "Verses of Starlight & Silicon",
+      "url": "https://poems.myzara.us.ci/",
+      "kind": "Writing",
+      "description": "An interactive digital anthology of six poetic realms.",
+      "source": "https://github.com/YourZara/Poems",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://yourzara.github.io/Poems/",
+          "label": "GitHub Pages redirect"
+        }
+      ]
+    },
+    {
+      "id": "moon",
+      "category": "study",
+      "owner": "jagdishsah",
+      "title": "The Moon — The Lit Side",
+      "url": "https://moon.jagdishsah.com.np/",
+      "kind": "Interactive poem",
+      "description": "Six movements about a wall, a moon and human distance, with touch, keyboard and visual interactions.",
+      "source": "https://github.com/Jagdishsah/The_Moon",
+      "status": "Opened",
+      "aliases": [],
+      "featured": true
+    },
+    {
+      "id": "emotions",
+      "category": "study",
+      "owner": "dayasah",
+      "title": "Emotions Unexpressed",
+      "url": "https://emotion.jagdishsah.com.np/",
+      "kind": "Writing",
+      "description": "An interactive anthology written as a digital book of unspoken words and quiet reflection.",
+      "source": "https://github.com/DayaSah/Emotions_UnExpressed",
+      "status": "Opened",
+      "aliases": [
+        {
+          "url": "https://dayasah.github.io/Emotions_UnExpressed/",
+          "label": "GitHub Pages redirect"
+        }
+      ]
+    },
+    {
+      "id": "first-html",
+      "category": "study",
+      "owner": "jagdishsah",
+      "title": "First HTML",
+      "url": "https://jagdishsah.github.io/daya.github.io/",
+      "kind": "Early coursework",
+      "description": "The preserved college HTML form and first steps into web development; an archive, not a data-collection service.",
+      "source": "https://github.com/Jagdishsah/daya.github.io",
+      "status": "Archive",
+      "aliases": []
+    }
+  ]
+}
