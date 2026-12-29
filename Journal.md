@@ -1,5 +1,9 @@
 # Journal
 
+## 2026-12-29 — Field-guide visual redesign
+
+Replaced the dark vault styling with an editorial atlas: cobalt typography, pale map-grid paper, a high-contrast inventory panel, category colors and compact printed-index cards. Preserved the generated catalogue, all 46 working addresses, keyboard/accessibility behavior, saved projects and filters. Responsive layout retains readable columns down to a single mobile column.
+
 ## 2026-12-29 — Project Atlas
 
 Expanded the verified directory from 23 cards to 39 destinations and 46 checked addresses, preserving the local calculator, custom domain and no-JavaScript access. Grouped verified redirect aliases rather than duplicating projects; omitted the unavailable deployments and did not publish any private repository links.

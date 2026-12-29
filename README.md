@@ -23,7 +23,7 @@ HTML, CSS and JavaScript; no framework, installation, external runtime dependenc
 | `index.template.html` | The static layout with catalogue placeholders. |
 | `tools/build-catalogue.js` | Generates and validates the complete progressive-enhancement HTML. Uses only Node's standard library. |
 | `index.html` | Generated, immediately browsable and deployable. Commit this file with the catalogue. |
-| `index.css` | Responsive layout, category accents, dark atlas design, and motion/accessibility styles. |
+| `index.css` | Responsive layout, category accents, editorial map-inspired design, and motion/accessibility styles. |
 | `script.js` | Search, combined filters, bookmarks, layout switching, sorting, discovery, and share links. |
 | `Calculator.html` | Existing local calculator demo. |
 | `CNAME` | Custom GitHub Pages domain. |
