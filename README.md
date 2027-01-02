@@ -2,7 +2,7 @@
 
 Source for **[url.jagdishsah.com.np](https://url.jagdishsah.com.np/)**, a browsable map of the public project ecosystem.
 
-The 29 December 2026 catalogue includes **39 destinations and 46 checked web addresses**, including seven verified redirect/alternate addresses and the local calculator. These are links that reached a page or redirect during the audit, not a continuous uptime promise or a full functionality audit. Aliases have their own links but do not inflate the destination count.
+The catalogue now includes **40 destinations and 47 checked web addresses**, including seven verified redirect/alternate addresses and the local calculator. These are links that reached a page or redirect during the audit, not a continuous uptime promise or a full functionality audit. Aliases have their own links but do not inflate the destination count.
 
 ## Explore
 
@@ -42,6 +42,6 @@ Preview using `python3 -m http.server 8000` and open localhost:8000, or open `in
 
 ## Link snapshot and limitations
 
-Source audit: 29 December 2026. The original live index, linked GitHub project metadata, portfolio branches and live page checks were used to curate the catalogue. A rendered landing page does not prove that every backend operation works. Previews and historical projects are labeled separately. The To-Do Vercel deployment returned 404, the Home subdomain did not connect, and the Project Zara Pages alias timed out; those three are not included as working links. Project Zara's verified custom-domain URL is used instead.
+Base source audit: 29 December 2026. On 2 January 2027, the public My Study library (6 subjects, 38 chapters) was added and the TempHost description was refreshed to reflect its current public file directory. Only those two destinations were rechecked; the rest retain the original audit. The original live index, linked GitHub project metadata, portfolio branches and live page checks were used to curate the catalogue. A rendered landing page does not prove that every backend operation works. Previews and historical projects are labeled separately. The To-Do Vercel deployment returned 404, the Home subdomain did not connect, and the Project Zara Pages alias timed out; those three are not included as working links. Project Zara's verified custom-domain URL is used instead.
 
 The catalogue can be checked by a person periodically; do not present the audit date as an automated current status.
