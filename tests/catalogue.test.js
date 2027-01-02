@@ -10,14 +10,14 @@ const cards = catalogue.cards;
 
 test("generated HTML is current, with deterministic counts and no missing tokens", () => {
   assert.equal(generate(),html);
-  assert.equal(cards.length,39);
-  assert.equal(validate(catalogue),46);
-  assert.equal((html.match(/<article class="card"/g)||[]).length,39);
-  assert.match(html,/46<\/b><span>checked addresses/);
+  assert.equal(cards.length,40);
+  assert.equal(validate(catalogue),47);
+  assert.equal((html.match(/<article class="card"/g)||[]).length,40);
+  assert.match(html,/47<\/b><span>checked addresses/);
   assert.doesNotMatch(html,/\{\{[A-Z]+\}\}/);
 });
 
-test("all 46 discovered addresses are unique and usable without JavaScript", () => {
+test("all 47 discovered addresses are unique and usable without JavaScript", () => {
   const decode = v => v.replace(/&amp;/g,"&").replace(/&quot;/g,'"').replace(/&#39;/g,"'");
   const hrefs = new Set([...html.matchAll(/href="([^"]+)"/g)].map(m=>decode(m[1])));
   for(const card of cards) {
@@ -71,4 +71,17 @@ test("content-hashed CSS and JavaScript are present, referenced, and identical t
   }
   assert.doesNotMatch(html,/<script[^>]*src="script\.js"/);
   assert.doesNotMatch(html,/<link[^>]*href="index\.css"/);
+});
+
+test("study library is a public destination without a private repository link", () => {
+  const library = cards.find(c => c.id === "bct-library");
+  assert.equal(library.url, "https://jagdishsah126.github.io/My_Study/");
+  assert.equal(library.category, "study");
+  assert.equal(library.source, undefined);
+  assert.doesNotMatch(html, /github\.com\/jagdishsah126\/My_Study/i);
+  assert.ok(html.includes('href="' + library.url + '"'));
+  const hub = cards.find(c => c.id === "temp-host");
+  assert.equal(hub.url, "https://temp.myzara.us.ci/");
+  assert.match(hub.description, /public downloads/);
+  assert.match(html, /study library and TempHost rechecked 2 Jan 2027/);
 });
