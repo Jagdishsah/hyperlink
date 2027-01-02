@@ -497,13 +497,24 @@
       "aliases": []
     },
     {
+      "id": "bct-library",
+      "category": "study",
+      "owner": "jagdishsah126",
+      "title": "My Study — BCT library",
+      "url": "https://jagdishsah126.github.io/My_Study/",
+      "kind": "Study resources",
+      "description": "Six third-semester subjects and 38 chapters with beginner-friendly study pages, slides, editable presentations, revision resources and exam practice.",
+      "status": "Opened",
+      "aliases": []
+    },
+    {
       "id": "temp-host",
       "category": "study",
       "owner": "yourzara",
-      "title": "Mid-Point Ellipse Algorithm",
+      "title": "TempHost — portable file hub",
       "url": "https://temp.myzara.us.ci/",
-      "kind": "Presentation",
-      "description": "A temporary academic presentation site for the Computer Graphics midpoint ellipse drawing algorithm.",
+      "kind": "Study resources",
+      "description": "Searchable public downloads, Computer Graphics Study Atlas, Unit 1 and midpoint ellipse presentations, study notes and source-code files.",
       "source": "https://github.com/YourZara/TempHost",
       "status": "Opened",
       "aliases": []

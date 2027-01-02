@@ -106,9 +106,9 @@ function fixture(href=origin,storage={}) {
 
 test("actual page-controller script handles search, owner/category filters, reset and live counts", () => {
   const f=fixture();
-  assert.equal(f.visible().length,39);
+  assert.equal(f.visible().length,40);
   assert.equal(f.els.get("explorer-controls").hidden,false);
-  assert.equal(f.els.get("status").textContent,"Showing 39 of 39 destinations");
+  assert.equal(f.els.get("status").textContent,"Showing 40 of 40 destinations");
   f.els.get("q").value="canteen";f.els.get("q").fire("input");
   assert.deepEqual(f.visible(),["canteen","canteen-admin"]);
   assert.equal(f.url().searchParams.get("q"),"canteen");
@@ -116,7 +116,7 @@ test("actual page-controller script handles search, owner/category filters, rese
   assert.equal(f.visible().length,0);
   assert.equal(f.els.get("empty").hidden,false);
   f.els.get("empty-reset").fire("click");
-  assert.equal(f.visible().length,39);
+  assert.equal(f.visible().length,40);
   assert.equal(f.url().search,"");
   f.chips.find(c=>c.dataset.category==="nepse").fire("click");
   assert.equal(f.visible().length,8);
@@ -144,4 +144,16 @@ test("page-controller bookmarks persist, list view, deep links and surprise work
   reload.by("canteen").save.fire("click");
   assert.equal(reload.visible().length,0);
   assert.equal(reload.els.get("saved-count").textContent,0);
+});
+
+test("study library can be found, saved and shared using its public URL", () => {
+  const f = fixture();
+  f.chips.find(c=>c.dataset.category==="study").fire("click");
+  f.els.get("q").value="BCT library"; f.els.get("q").fire("input");
+  assert.deepEqual(f.visible(),["bct-library"]);
+  f.by("bct-library").save.fire("click");
+  assert.equal(f.by("bct-library").save.attrs["aria-pressed"],"true");
+  const restored=fixture(f.url().href, f.storage);
+  assert.deepEqual(restored.visible(),["bct-library"]);
+  assert.equal(restored.by("bct-library").save.attrs["aria-pressed"],"true");
 });
